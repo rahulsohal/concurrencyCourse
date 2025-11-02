@@ -1,0 +1,1 @@
+package sohal.project.sec09.security;public enum UserRole {    ADMIN,    EDITOR,    VIEWER,    ANONYMOUS;}

@@ -1,0 +1,1 @@
+package sohal.project.sec08;public class L07AnyOf {}

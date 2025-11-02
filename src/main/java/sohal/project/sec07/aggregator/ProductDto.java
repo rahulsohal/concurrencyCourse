@@ -1,0 +1,1 @@
+package sohal.project.sec07.aggregator;public record ProductDto(int productId, String product, String rating) {}
